@@ -7,7 +7,7 @@ namespace SortArrayApp
         static void Main(string[] args)
         {
             Console.WriteLine("СОРТИРОВКА МАССИВА (МЕТОД ВЫБОРА)");
-            Console.WriteLine("Демонстрационный пример для GitHub");
+            Console.WriteLine("Демонстрационный пример для GitHub");  // ← НОВАЯ СТРОКА
 
             // Инициализация массива
             int[] nums = { 64, 25, 12, 22, 11 };
@@ -22,6 +22,10 @@ namespace SortArrayApp
             // Вывод результата
             Console.Write("Отсортированный массив: ");
             PrintArray(nums);
+
+            // ↓↓↓ НОВЫЙ КОД (3 строки) ↓↓↓
+            // Дополнительная информация о массиве
+            ShowArrayInfo(nums);
         }
 
         // Алгоритм сортировки выбором
@@ -58,6 +62,17 @@ namespace SortArrayApp
                     Console.Write(" | ");
             }
             Console.WriteLine();
+        }
+
+        // ↓↓↓ НОВЫЙ МЕТОД (весь метод) ↓↓↓
+        // Дополнительная информация о массиве
+        static void ShowArrayInfo(int[] arr)
+        {
+            Console.WriteLine();
+            Console.WriteLine("--- ИНФОРМАЦИЯ О МАССИВЕ ---");
+            Console.WriteLine($"Длина массива: {arr.Length}");
+            Console.WriteLine($"Минимальный элемент: {arr[0]}");
+            Console.WriteLine($"Максимальный элемент: {arr[arr.Length - 1]}");
         }
     }
 }
