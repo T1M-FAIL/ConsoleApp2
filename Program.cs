@@ -7,6 +7,7 @@ namespace SortArrayApp
         static void Main(string[] args)
         {
             Console.WriteLine("СОРТИРОВКА МАССИВА (МЕТОД ВЫБОРА)");
+            Console.WriteLine("Демонстрационный пример для GitHub");
 
             // Инициализация массива
             int[] nums = { 64, 25, 12, 22, 11 };
